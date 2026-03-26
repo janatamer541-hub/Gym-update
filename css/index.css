@@ -1,0 +1,328 @@
+
+header{
+
+        background-image: url(../Gym_Images/b1.jpg);
+    width: 100%;
+    height: 100vh;
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+
+  
+
+position: relative;
+
+
+}
+header .content{
+position: absolute;
+top: 50%;
+left: 10%;
+transform: translatey(-50%);
+}
+header li span.text:after{
+    content: "";
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: #e55556;
+    margin-top: 2px;
+    opacity: 0;
+    transition-duration: .5s
+ }
+ header li:hover span.text:after{
+    opacity: 1;
+ }
+header .content button{
+    color: #fff;
+    border: 2px solid #e55556;
+    background-color: #000;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 0;
+    margin-top: 10px;
+}
+header .content button:hover{
+    background-color: transparent;
+}
+header .container h1
+ {
+    font-size: 60px;
+    letter-spacing: 4px;
+}
+#About .row .part1 .item h2{
+color: #e55556;
+font-size: 40px;
+margin-bottom: 30px;
+} 
+#About .row .part2 img{
+    max-width: 80%;
+margin-top: 50px;
+
+}
+#About .part2 .item
+
+ {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#services{
+    background-color: #e55556;
+}
+#services .container h2{
+
+font-size: 40px;
+}
+#services .container .part1 .item button{
+    background-color: #000;
+    border-radius: 0;
+    color: #fff;
+}
+#services .container .part1 .item h2{
+
+font-size: 30px;
+}
+#services .part2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#services .part2 .item  i {
+    font-size: 35px;
+    color: #e55556;
+    width: 100px;
+    height: 100px;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    border: 1px solid #000;
+}
+#services  .part1 .item button:hover{
+    background-color:#E97272;
+}
+#clients .container .row img
+{
+    border-radius: 100%;
+    border: 2px solid #e55556;
+
+}
+#clients .container h2{
+
+font-size: 40px;
+
+}
+#clients .container h4{
+    color: #e55556;
+    margin-bottom: 20px;
+}
+#clients .container .row p
+
+ {
+    width: 90%;
+    margin: auto;
+    margin-bottom: 30px;
+ }
+#Trainers{
+    background-color: #e55556;
+}
+#Trainers .container h2{
+
+font-size: 40px;
+
+}
+#Trainers .container h4{
+    color:#E97272;
+    font-size: 25px;
+}
+#Trainers .container h5{
+    font-size: 15px;
+    letter-spacing: 1;
+}
+
+#Trainers .item .platform
+
+ {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#Trainers .item .platform a i {
+    width: 35px;
+    height: 35px;
+    background-color: #e55556;
+    color: #fff;
+    border: 1px solid #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100%;
+    transition-duration: .5s;
+}
+#Trainers .item .platform a:hover i {
+color: #E97272;
+background-color: white;
+}
+#Trainers .item img
+
+ {
+    border-radius: 100%;
+    border: 5px solid #e55556;
+    margin-bottom: 20px;
+}
+#Trainers .item
+
+ {
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #000;
+    box-shadow: 0 1px 3px 1px #000;
+    color: #000;
+    border-radius: 10px;
+}
+#Trainers .item .platform a
+
+ {
+    text-decoration: none;
+}
+#Gallery .container .prtofole{
+        display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 300px);
+    border-radius: 10px;
+    overflow: hidden;
+
+}
+#Gallery .container .prtofole .same{
+background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+#Gallery .container .prtofole .photo1{
+background-image: url(../Gym_Images/g1.jpg);
+    grid-row: span 2;
+}
+#Gallery .container .prtofole .photo2{
+background-image: url(../Gym_Images/g5.jpg);
+}
+#Gallery .container .prtofole .photo3{
+background-image: url(../Gym_Images/g3.jpg);
+}
+#Gallery .container .prtofole .photo4{
+background-image: url(../Gym_Images/g6.jpg);
+ grid-row: span 2;
+}
+#Gallery .container .prtofole .photo5{
+background-image: url(../Gym_Images/ga.jpg);
+ 
+}
+#Gallery .container .prtofole .photo6{
+background-image: url(../Gym_Images/g4.jpg);
+}
+#Gallery .container .prtofole .photo7{
+background-image: url(../Gym_Images/gb.jpg);
+}
+#Contact iframe
+
+ {
+    width: 100%;
+    height: 400px;
+    margin-bottom: 30px;
+}
+#Contact .container i
+
+ {
+    font-size: 15px;
+    color: #fff;
+    width: 60px;
+    height: 60px;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #e55556;
+    margin: auto;
+    
+}
+#Contact .container a
+
+ {
+    text-decoration: none;
+    color: #000;
+   display: block;
+    width:50%;
+    margin: auto;
+}
+#Contact .container form {
+    width: 70%;
+    margin: auto;
+}
+#Contact .container form .item input {
+    border: none;
+    border-bottom: 1px solid #e55556;
+    border-radius: 0;
+    transition-duration: .5s;
+}
+#Contact .container form .item textarea {
+    border: none;
+    border-bottom: 1px solid #e55556;
+    border-radius: 0;
+    transition-duration: .5s;
+}
+#Contact .container form textarea {
+    height: 200px;
+    
+}
+#Contact .container  button {
+    color: #fff;
+    background-color: #000;
+    padding: 8px 32px;
+    
+}
+#Contact .container  button:hover {
+background-color: #E97272;
+}
+footer{
+    background-color: #333333;
+}
+footer .container .item h5{
+    color: #e55556;
+}
+footer .container .item ul li a{
+ text-decoration: none;
+ color: white;
+}
+footer .container .item ul li a:hover{
+color: #e55556;
+}
+footer  .row .img{
+    width: 90%;
+}
+footer .container .row .col-lg-4{
+    margin-top: 30px;
+}
+
+
+
+footer .footer{
+    border-top: 1px solid #fff;
+    color: #fff;
+}
+footer    .row .last{
+    border-bottom: 1px solid #e55556;
+    width: 90%;
+}
+footer .container .item .last h4,
+footer .container .item .last h5{
+    font-size: 15px;
+    letter-spacing: 0;
+}
+footer  span{
+color: #e55556;
+}
+
+

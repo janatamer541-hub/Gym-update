@@ -1,0 +1,167 @@
+@media (max-width: 1300px) {
+#About .row .part1 .item h2{
+    
+    margin-top: 50px;
+}
+#About .container .row{
+    display: block;
+}
+#About .container .row .col-6 {
+    width: 100%;
+
+}
+    header nav.navbar .navbar-toggler
+
+ {
+        border: 1px solid #fff;
+        width: 50px;
+        height: 42px;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        
+    }
+    header nav.navbar .navbar-nav
+
+ {
+        background-color: #000;
+        color: #e55556;
+        text-align: center;
+        margin-top: 6px;
+        padding: 10px 0;
+        border-radius: 12px;
+        z-index: 10;
+    position: relative;
+    width: 90%;
+    margin: auto;
+    }
+    header nav.navbar .navbar-nav .nav-item .nav-link:after
+
+ {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 2px;
+    background-color: #e55556;
+    margin-top: 2px;
+    opacity: 0;
+    transition-duration: .5s;
+    margin: auto;
+ }
+ header nav.navbar .navbar-nav .nav-item .nav-link.active:after
+
+ {
+    opacity: 1;
+}
+/* header .container .content{
+    width: 100%;
+} */
+ header li span.text:after
+
+ {
+display: none;
+}
+header .container h1
+
+ {
+    font-size: 25px;
+    letter-spacing: 1px;
+        margin-bottom: 25px;
+}
+header .content
+
+ {
+    position: absolute;
+    top: 50%;
+    left: 3%; 
+    transform: translatey(-50%);
+}
+header .content button {
+    color: #fff;
+    border: 2px solid #e55556;
+    background-color: #000;
+    font-weight: 600;
+
+    border-radius: 0;
+    margin-top: 10px;
+    padding: 8px 16px;
+        font-size: 14px
+}
+    #services .row:not(:nth-of-type(2))
+{
+        flex-direction: column-reverse;
+    }
+    #services .part2{
+            margin-bottom: 15px;
+    }
+    #services .container h2
+{
+    font-size: 25px;
+}
+
+#services .container .part1 .item h2
+ {
+    font-size: 20px;
+}
+#Gallery .container .prtofole
+ {
+grid-template-columns: repeat(1, 1fr);
+        grid-template-rows: repeat(7, 300px);
+        width: 80%;
+        margin: auto;
+ }
+#Gallery .container .prtofole .photo4,
+#Gallery .container .prtofole .photo1{
+
+
+ 
+        grid-row: initial;
+    
+
+}
+#clients .container .row p
+
+ {
+ width: 100%;
+}
+footer .row .img
+
+ {
+    width: initial;
+}
+footer .row .last
+ {
+margin: auto;
+}
+#clients .item{
+        flex-direction: column-reverse;
+    display: flex;
+}
+#clients .container h4
+
+ {
+margin-top: 15px;
+}
+}
+
+@media (min-width: 371px) and (max-width: 1300px) {
+
+}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+
+}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {
+
+}
+
+@media (min-width: 1181px) and (max-width: 1300px) {
+
+}
